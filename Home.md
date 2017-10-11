@@ -1,7 +1,7 @@
 # Welcome to the Hello-world wiki!
 
-The Hello-world repository is a collection of my SQL code samples. Code samples include both Data Definition Language(DDL) and Data Manipulation Language(DML).
+The Hello-world repository is a collection of my SQL code samples. Code samples include both **Data Definition Language(DDL) **and **Data Manipulation Language(DML)**.
 
-DDL code samples were written as part of two (2) projects. One (1) the creation of a board game schema and two (2) a programming meet up group called Code-Mates.
+**DDL code samples** were written as part of two (2) projects. One (1) the creation of a board game schema and two (2) a programming meet up group called Code-Mates.
 
 DML code samples were written to develop data extraction and data analysis skills to aid my development as a Business Analyst. 
