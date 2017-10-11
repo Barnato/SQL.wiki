@@ -1,4 +1,4 @@
-I found the course **[Coursera: Managing Big Data with Mysql](https://www.coursera.org/learn/analytics-mysql)** hard in the later stages. However, it is a quick way of moving beyond beginner level SQL. 
+I found the course **[Coursera: Managing Big Data with Mysql](https://www.coursera.org/learn/analytics-mysql)** hard in the later stages. However, it is a quick way of moving beyond beginner level SQL. Below are links to queries I wrote which taught me particularly usefull SQL statements. 
 
 [TOP](https://github.com/Barnato/SQL/blob/master/Managing%20Big%20Data%20with%20MySQL%20Highest%20price%20%20FOR%20SKU%203631365%3F)
 
