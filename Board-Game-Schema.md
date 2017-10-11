@@ -4,4 +4,4 @@ I made some small changes including adding an **Invitation** table and a **Messa
 
 The **Message** table would allow players to message each other. 
 
-The **Result** table in the Vetabelo data model also become the **Game** table in my schema and an additional table was added called the **Status** table. This is because I wanted to separate the recording of the result (e.g. score) from the recording of the winner identity and loser identity. 
+The **Result** table in the Vetabelo data model became the **Game** table in my schema and an additional table was added called the **Status** table. This is because I wanted to separate the recording of the result (e.g. score) from the recording of the winner identity and loser identity. 
