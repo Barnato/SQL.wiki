@@ -6,6 +6,9 @@ I found the course **[Coursera: Managing Big Data with Mysql](https://www.course
 
 [JOIN](https://github.com/Barnato/SQL/blob/master/Managing%20Big%20Data%20with%20MySQL%20Week%203%20Exercise%207)
 
+[GROUP BY & ORDER BY](https://github.com/Barnato/SQL/blob/master/Managing%20Big%20Data%20with%20MySQL%20Week%203%20Exercise%207)
+
+
 
 
 
