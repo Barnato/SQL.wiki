@@ -1,4 +1,4 @@
-Welcome to the Hello-world wiki!
+#Welcome to the Hello-world wiki!#
 
 The Hello-world repository is a collection of my SQL code samples. Code samples include both Data Definition Language(DDL) and Data Manipulation Language(DML).
 
