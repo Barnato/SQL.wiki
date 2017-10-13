@@ -1,4 +1,4 @@
-I really enjoy Hackerrank challenges. Hackerrank is a platform providing challenges to help coders learn and also posts job recruitment related tests.
+I really enjoy Hackerrank challenges. [Hackerrank](https://www.hackerrank.com/domains/sql/select) is a platform providing challenges to help coders learn and it also includes job recruitment related tests.
 
 [Hackerrank The Pads](https://github.com/Barnato/SQL/blob/master/Hackerrank%20The%20PADS)
 
