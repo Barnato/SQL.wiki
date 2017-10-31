@@ -1,6 +1,6 @@
 # Free SQL learning Resources
 
-Below is a table that lists useful free sources, which provide interfaces, so the user can see the output of their queries.
+Below is a table that lists free SQL learning resources, which provide interfaces, so the user can see the output of their queries.
 
 |Name                                                |URL                                                     |Interface |
 |:---------------------------------------------------|:-------------------------------------------------     | :------- |
