@@ -2,7 +2,7 @@
 
 Below is a table that lists free SQL learning resources, which provide interfaces, so the user can see the output of their queries.
 
-|Name                                                |URL                                                     |Interface |
+|Name                                                |URL                                                    |Interface |
 |:---------------------------------------------------|:-------------------------------------------------     | :------- |
 | SQL Fundamentals SoloLearn: Learn to code for FREE!|https://www.sololearn.com/Course/SQL/                  |   Yes    |
 | Learn SQL Codecademy                               |https://www.codecademy.com/learn/learn-sql             |   Yes    |
