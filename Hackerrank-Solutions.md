@@ -11,3 +11,5 @@ Below are some challenges I have solved:
 [Hackerrank The Report](https://github.com/Barnato/SQL/blob/master/Hackerrank%20The%20Report)
 
 [Top Competitors](https://github.com/Barnato/SQL/blob/master/Hackerrank%20Top%20Competitors)
+
+[Weather Observation] (https://github.com/Barnato/SQL/blob/master/Hackerrank:%20Weather%20Observation%20Station%2018)
