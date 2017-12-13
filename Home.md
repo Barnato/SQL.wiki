@@ -1,4 +1,4 @@
-# Welcome to the SQL wiki!
+# Welcome to my SQL wiki
 
 The SQL repository is a collection of my SQL code samples. Code samples include both **Data Definition Language(DDL)** and **Data Manipulation Language(DML)**.
 
