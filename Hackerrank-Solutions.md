@@ -13,3 +13,6 @@ Below are some links to challenges I have solved and their solutions:
 [Top Competitors](https://github.com/Barnato/SQL/blob/master/Hackerrank%20Top%20Competitors)
 
 [Weather Observation Station 18](https://github.com/Barnato/SQL/blob/master/Hackerrank%20Weather%20Observation%20Station%2018)
+
+[Weather Observation Station 20]
+https://github.com/Barnato/SQL/blob/master/Hackerrank%20Weather%20Station%20Observation%2020
