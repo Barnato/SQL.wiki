@@ -1,8 +1,6 @@
 # Hackerrank Solutions
 
-I really enjoy Hackerrank challenges. 
-
-[Hackerrank](https://www.hackerrank.com/domains/sql/select) is a platform providing challenges to help coders learn and it also includes job recruitment related tests.
+[Hackerrank](https://www.hackerrank.com/domains/sql/select) is a platform providing challenges to help coders learn and it also includes job recruitment related tests. It is one of the best free resources to learn SQL.
 
 Below are some links to challenges I have solved and their solutions:
 
