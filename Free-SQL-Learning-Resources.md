@@ -15,5 +15,5 @@ SQLBolt    | https://sqlbolt.com/lesson/select_queries_with_joins| Yes
 
 For beginners to SQL I would recommend first doing SoloLearn, then completing SQL Codeacademy, then W3 resource SQL exercises and then attempting the challenges on HackerEarth and HackerRank. 
 
-For novices, the first couple of tasks on SQLBolt are also good. The interactive interface combined with detailed explanations as to the commands you will use per tasks, makes it an excellent learning resource.
+For novices, the first couple of tasks on SQLBolt are also good. The interactive interface combined with detailed explanations as to the commands you will use per task makes it an excellent learning resource.
 
