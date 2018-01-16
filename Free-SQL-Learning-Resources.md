@@ -11,9 +11,13 @@ Below is a table that lists free SQL learning resources, which provide interface
 SQLBolt    | https://sqlbolt.com/lesson/select_queries_with_joins| Yes
                                      
   
-*****Warning: HackerEarth has some advanced programming challenges and quizzes and may not be best for beginners to SQL.***** 
+**Warning: HackerEarth has some advanced programming challenges and quizzes and may not be best for beginners to SQL.**
 
-For beginners to SQL I would recommend first doing SoloLearn, then completing SQL Codeacademy, then W3 resource SQL exercises and then attempting the challenges on HackerEarth and HackerRank. 
+For beginners to SQL use these learning resources in this order
+SoloLearn
+1. SQL Codeacademy
+2. W3 resource SQL exercises 
+3. HackerEarth and HackerRank
 
 For novices, the first couple of tasks on SQLBolt are also good. The interactive interface combined with detailed explanations as to the commands you will use per task makes it an excellent learning resource.
 
