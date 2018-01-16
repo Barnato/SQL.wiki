@@ -14,7 +14,7 @@ You can also navigate to the repo on Github and go to the code tab and search fo
 
 ![Image of commit number from terminal](https://github.com/Barnato/SQL/blob/master/Screen%20Shot%202018-01-15%20at%2010.53.48%20PM.png)
 
-You can use this number to search for your changes and then compare the two branches
+You can use this number 609d03f (see above screen shot) to search for your changes and then compare the two branches
 
 ![Image of commit number](https://github.com/Barnato/SQL/blob/master/Screen%20Shot%202018-01-15%20at%2010.55.19%20PM.png)
 
