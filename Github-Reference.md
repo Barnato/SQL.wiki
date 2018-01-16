@@ -1,0 +1,1 @@
+![](SQL/Screen Shot 2018-01-15 at 10.33.19 PM.png)
