@@ -16,15 +16,10 @@ Adding new file to GitHub using the command line
 
 8. git init
 
-9. Add the files in your new local repository. This stages them for the first commit.
-git add .
-
-Adds the files in the local repository and stages them for commit. To unstage a file, use 'git reset HEAD YOUR-FILE'.
-
-Commit the files that you've staged in your local repository. Note if specifying specific file need full filename and file extension e.g. filename.rtf
+9. git add .
+Adds the files in the local repository and stages them for commit. To unstage a file, use 'git reset HEAD        YOUR-FILE'. Note if specifying specific file need full filename and file extension e.g. filename.rtf
 
 10. git commit -m "First commit" 
-
 commits the tracked changes and prepares them to be pushed to a remote repository. To remove this commit and modify the file, use 'git reset --soft HEAD~1' and commit and add the file again.
 
 9. Copy remote repository URL field. At the top of your GitHub repository's Quick Setup page, click to copy the remote repository URL.
