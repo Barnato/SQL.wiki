@@ -19,9 +19,9 @@ Adding new file to GitHub using the command line
 9. Add the files in your new local repository. This stages them for the first commit.
 git add .
 
-**Adds the files in the local repository and stages them for commit. To unstage a file, use 'git reset HEAD YOUR-FILE'.**
+Adds the files in the local repository and stages them for commit. To unstage a file, use 'git reset HEAD YOUR-FILE'.
 
-**Commit the files that you've staged in your local repository. Note if specifying specific file need full filename and file extension** e.g. filename.rtf
+Commit the files that you've staged in your local repository. Note if specifying specific file need full filename and file extension e.g. filename.rtf
 
 10. git commit -m "First commit" 
 
