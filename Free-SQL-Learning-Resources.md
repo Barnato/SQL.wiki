@@ -17,7 +17,8 @@ For beginners to SQL use these learning resources in this order
 SoloLearn
 1. SQL Codeacademy
 2. W3 resource SQL exercises 
-3. HackerEarth and HackerRank
+3. SQLbolt
+4. HackerEarth and HackerRank
 
 For novices, the first couple of tasks on SQLBolt are also good. The interactive interface combined with detailed explanations as to the commands you will use per task makes it an excellent learning resource.
 
