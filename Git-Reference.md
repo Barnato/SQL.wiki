@@ -1,37 +1,42 @@
-Adding new file to GitHub using the command line 
+Create a new repository and commit changes:
 
-1. Mkdir ~/sqlvicky
+From folder ~/GitHub/
 
-2. Cd ~/sqlvicky/sql2
+0. Create repository on github barnato/sql
 
-3. Inside the ~/sql2
+1. Git clone https://github.com/Barnato/SQL.git 
 
-4. git clone https://github.com/Barnato/SQL.git
+OR
 
-5. Create new file 
+1. Git init SQL - create a new local branch called SQL. (Will 
+need to manually configure repository to use github as remote
+git remote add origin git@github.com:matttelliott/testestestes.git
+)
 
-6. Save changes
+2. Cd SQL
 
-7. Initialize the local directory as a Git repository.
+3. Git checkout -b feature-branch - create a new branch to keep working changes separate from production.
 
-8. git init
+4. Create file. Make changes.
 
-9. git add .
-Adds the files in the local repository and stages them for commit. To unstage a file, use 'git reset HEAD        YOUR-FILE'. Note if specifying specific file need full filename and file extension e.g. filename.rtf
+5. Git status - show status of current directory - which files are changed and which files will be included in the next commit.
 
-10. git commit -m "First commit" 
-commits the tracked changes and prepares them to be pushed to a remote repository. To remove this commit and modify the file, use 'git reset --soft HEAD~1' and commit and add the file again.
+6. Git add . - add all files in the directory to the staging area for the next commit.
 
-9. Copy remote repository URL field. At the top of your GitHub repository's Quick Setup page, click to copy the remote repository URL.
+7. Git commit - opens editor and creates a new commit with all changes currently in the staging area.
 
-10. In Terminal, add the URL for the remote repository where your local repository will be pushed. 
-Git remote add origin remote repository URL 
-Sets the new remote
+8. Git push - push changes to github. May need to do git push --set-upstream origin feature-branch
 
-11. git remote -v 
-Verifies the new remote URL
+Create a pull request
 
-12. Push the changes in your local repository to GitHub. 
-git push -u origin master
+1. Go to github.com/code-mates/fastpic
 
-13. Pushes the changes in your local repository up to the remote repository you specified as the origin
+2. If your branch is not shown on the main page, go to the pull requests tab and click new pull request
+
+3. Add a descriptive message and title for your pull request
+
+4. Create the pull request
+
+5. Wait for teammates to review pull request
+
+6. When the pull request is approved, squash and merge it into master branch
