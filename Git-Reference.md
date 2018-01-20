@@ -1,4 +1,4 @@
-Create a new repository and commit changes:
+**Create a new repository and commit changes:**
 
 From folder ~/GitHub/
 
@@ -6,7 +6,7 @@ From folder ~/GitHub/
 
 1. Git clone https://github.com/Barnato/SQL.git 
 
-OR
+_OR_
 
 1. Git init SQL - create a new local branch called SQL. (Will 
 need to manually configure repository to use github as remote
@@ -27,7 +27,7 @@ git remote add origin git@github.com:matttelliott/testestestes.git
 
 8. Git push - push changes to github. May need to do git push --set-upstream origin feature-branch
 
-Create a pull request
+**Create a pull request**
 
 1. Go to github.com/code-mates/fastpic
 
