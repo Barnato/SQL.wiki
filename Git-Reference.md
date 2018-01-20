@@ -6,7 +6,7 @@ From folder ~/GitHub/
 
 1. Git clone https://github.com/Barnato/SQL.git 
 
-_OR_
+**OR**
 
 1. Git init SQL - create a new local branch called SQL. (Will 
 need to manually configure repository to use github as remote
