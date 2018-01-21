@@ -1,4 +1,4 @@
-How to Install SQL Server 2017 on a Mac
+# How To Install SQL Server 2017 on a Mac
 
 Instructions taken from [Database Guide](http://database.guide/how-to-install-sql-server-on-a-mac/)
 
@@ -12,6 +12,6 @@ Instructions taken from [Database Guide](http://database.guide/how-to-install-sq
 8. Connect to SQL Server
 9. Run a Quick Test
 
-Database Administration Tool on a Mac
+How To Install Database Administration Tool on a Mac
 
 Install [RazorSQL](https://razorsql.com)
