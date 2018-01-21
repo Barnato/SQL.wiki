@@ -12,6 +12,6 @@ Instructions taken from [Database Guide](http://database.guide/how-to-install-sq
 8. Connect to SQL Server
 9. Run a Quick Test
 
-# Database Administration Tool on a Mac
+Database Administration Tool on a Mac
 
 Install [RazorSQL](https://razorsql.com)
