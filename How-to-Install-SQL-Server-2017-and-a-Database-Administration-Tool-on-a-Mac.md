@@ -1,4 +1,6 @@
-# Instructions taken from [Database Guide](http://database.guide/how-to-install-sql-server-on-a-mac/)
+How to Install SQL Server 2017 on a Mac
+
+# Instructions taken from [Database Guide] (http://database.guide/how-to-install-sql-server-on-a-mac)
 
 1. Install Docker
 2. Launch Docker
