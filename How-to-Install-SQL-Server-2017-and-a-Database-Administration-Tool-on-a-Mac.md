@@ -1,4 +1,4 @@
-# Instructions taken from [Database Guide](http://database.guide/how-to-install-sql-server-on-a-mac/).
+# Instructions taken from [Database Guide](http://database.guide/how-to-install-sql-server-on-a-mac/)
 
 1. Install Docker
 2. Launch Docker
