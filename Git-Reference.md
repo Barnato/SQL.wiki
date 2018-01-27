@@ -21,12 +21,13 @@ git remote add origin git@github.com:matttelliott/testestestes.git
 
 5. Git status - show status of current directory - which files are changed and which files will be included in the next commit.
 
-6. Git add . - add all files in the directory to the staging area for the next commit.
+6. Git add - A add all files in the directory to the staging area for the next commit. 
 
 7. Git commit - opens editor and creates a new commit with all changes currently in the staging area.
 
 8. Git push - push changes to github. May need to do git push --set-upstream origin feature-branch
 
+Note: If you do not know your branch name Git branch
 **Create a pull request**
 
 1. Go to github.com/code-mates/fastpic
