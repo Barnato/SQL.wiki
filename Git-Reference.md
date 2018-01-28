@@ -41,3 +41,13 @@ Note: If you do not know your branch name Git branch
 5. Wait for teammates to review pull request
 
 6. When the pull request is approved, squash and merge it into master branch
+
+Forgetting To Create a New Branch and Committing to Master
+
+1. Git log - check the commits and record the first seven characters of the sha associated with the commit you would like to undo. 
+
+2. Git reset [sha number] e.g., git reset 2f7efb32
+
+3. Do git log again. The commit you made accidentally should no longer be in the log (check for the sha).   
+
+4.Go back to step 3 Git checkout -b feature-branch - create a new branch to keep working changes separate from production.
