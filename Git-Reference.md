@@ -44,6 +44,8 @@ Note: If you do not know your branch name Git branch
 
 Forgetting To Create a New Branch and Committing to Master
 
+This [Meant to Create a New Branch First](https://lostechies.com/derickbailey/2010/06/08/git-d-oh-i-meant-to-create-a-new-branch-first/) proved a useful resource when I got over-enthusiastic and went straight into working in the code without creating a new branch. 
+
 1. Git log - check the commits and record the first seven characters of the sha associated with the commit you would like to undo. 
 
 2. Git reset [sha number] e.g., git reset 2f7efb32
