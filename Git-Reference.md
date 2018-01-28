@@ -42,7 +42,7 @@ Note: If you do not know your branch name Git branch
 
 6. When the pull request is approved, squash and merge it into master branch
 
-Forgetting To Create a New Branch and Committing to Master
+**Forgetting To Create a New Branch and Committing to Master**
 
 This [Meant to Create a New Branch First](https://lostechies.com/derickbailey/2010/06/08/git-d-oh-i-meant-to-create-a-new-branch-first/) proved a useful resource when I got over-enthusiastic and went straight into working in the code without creating a new branch. 
 
