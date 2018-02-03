@@ -1,4 +1,4 @@
-Use to test mysql code
+**Use to test mysql code before commits**:
 
 Connect to vagrant virtual machine
 
