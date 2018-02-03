@@ -1,3 +1,5 @@
+Use to test mysql code
+
 Connect to vagrant virtual machine
 
 0. From code repository (eg fastpic)
