@@ -15,17 +15,19 @@ git remote add origin git@github.com:matttelliott/testestestes.git
 
 2. Cd SQL
 
-3. Git checkout -b feature-branch - create a new branch to keep working changes separate from production.
+3. Git pull (to avoid merge conflicts)
 
-4. Create file. Make changes.
+4. Git checkout -b feature-branch - create a new branch to keep working changes separate from production.
 
-5. Git status - show status of current directory - which files are changed and which files will be included in the next commit.
+5. Create file. Make changes.
 
-6. Git add - A add all files in the directory to the staging area for the next commit. 
+6. Git status - show status of current directory - which files are changed and which files will be included in the next commit.
 
-7. Git commit - opens editor and creates a new commit with all changes currently in the staging area.
+7. Git add - A add all files in the directory to the staging area for the next commit. 
 
-8. Git push - push changes to github. May need to do git push --set-upstream origin feature-branch
+8. Git commit - opens editor and creates a new commit with all changes currently in the staging area.
+
+9. Git push - push changes to github. May need to do git push --set-upstream origin feature-branch
 
 Note: If you do not know your branch name Git branch
 **Create a pull request**
