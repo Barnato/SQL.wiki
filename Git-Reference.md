@@ -17,7 +17,7 @@ git remote add origin git@github.com:matttelliott/testestestes.git
 
 3. Git pull (to avoid merge conflicts)
 
-**Create A new Branch**
+**Create A New Branch**
 
 1. Git checkout -b [name of feature-branch] - create a new branch to keep working changes separate from production.
 
@@ -35,7 +35,7 @@ git remote add origin git@github.com:matttelliott/testestestes.git
 
 Note: If you do not know your branch name use the command Git branch
 
-**Create a pull request**
+**Create a Pull Request**
 
 1. Go to github.com/code-mates/fastpic
 
@@ -43,7 +43,7 @@ Note: If you do not know your branch name use the command Git branch
 
 3. Add a descriptive message and title for your pull request
 
-4. Create the pull request
+4. Create the Pull Request
 
 5. Wait for teammates to review pull request
 
