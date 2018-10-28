@@ -59,4 +59,4 @@ This article [Git Oh I Meant to Create a New Branch First](https://lostechies.co
 
 3. Do git log again. The commit you made accidentally should no longer be in the log (check for the sha).   
 
-4.Go back to step 3 Git checkout -b feature-branch - create a new branch to keep working changes separate from production.
+4. Go back to step 3 Git checkout -b feature-branch - create a new branch to keep working changes separate from production.
