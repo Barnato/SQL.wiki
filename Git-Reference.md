@@ -17,19 +17,24 @@ git remote add origin git@github.com:matttelliott/testestestes.git
 
 3. Git pull (to avoid merge conflicts)
 
-4. Git checkout -b [name of feature-branch] - create a new branch to keep working changes separate from production.
+### Create A new Branch
 
-5. Create file. Make changes.
+1. Git checkout -b [name of feature-branch] - create a new branch to keep working changes separate from production.
 
-6. Git status - show status of current directory - which files are changed and which files will be included in the next commit.
+###Commit Changes
 
-7. Git add - A add all files in the directory to the staging area for the next commit. 
+1. Create file. Make changes.
 
-8. Git commit - opens editor and creates a new commit with all changes currently in the staging area.
+2. Git status - show status of current directory - which files are changed and which files will be included in the next commit.
 
-9. Git push - push changes to github. May need to do git push --set-upstream origin feature-branch
+3. Git add - A add all files in the directory to the staging area for the next commit. 
 
-Note: If you do not know your branch name Git branch
+4. Git commit - opens editor and creates a new commit with all changes currently in the staging area.
+
+5. Git push - push changes to github. May need to do git push --set-upstream origin feature-branch
+
+Note: If you do not know your branch name use the command Git branch
+
 **Create a pull request**
 
 1. Go to github.com/code-mates/fastpic
