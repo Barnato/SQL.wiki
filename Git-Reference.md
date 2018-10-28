@@ -17,11 +17,11 @@ git remote add origin git@github.com:matttelliott/testestestes.git
 
 3. Git pull (to avoid merge conflicts)
 
-##Create A new Branch
+##Create A new Branch##
 
 1. Git checkout -b [name of feature-branch] - create a new branch to keep working changes separate from production.
 
-##Commit Changes
+##Commit Changes##
 
 1. Create file. Make changes.
 
