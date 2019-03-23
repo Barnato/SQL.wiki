@@ -39,7 +39,7 @@ Note: If you do not know your branch name use the command Git branch
 
 **Create a Pull Request**
 
-1. Go to github.com/barnato/python
+1. Go to github.com/barnato/sql
 
 2. If your branch is not shown on the main page, go to the pull requests tab and click new pull request
 
