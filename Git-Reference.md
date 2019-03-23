@@ -47,9 +47,9 @@ Note: If you do not know your branch name use the command Git branch
 
 4. Create the Pull Request
 
-5. Wait for teammates to review pull request
+5. Wait for teammates to review pull request. Of it is a repo you have rights to click Compare pull requests.
 
-6. When the pull request is approved, squash and merge it into master branch
+6. When the pull request is approved (either by yourself or team member), merge it into master branch
 
 **Forgetting To Create a New Branch and Committing to Master**
 
