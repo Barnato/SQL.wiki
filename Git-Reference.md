@@ -2,20 +2,22 @@
 
 From folder ~/GitHub/
 
-0. Create repository on github barnato/sql
+0. On GitHub, navigate to the main page of the repository.
 
-1. Git clone https://github.com/Barnato/SQL.git 
+1. Create repository on github barnato. Example is SQL repo.
 
-**OR**
+2. Git clone and copy https://github.com/Barnato/SQL.git 
 
-1. Git init SQL - create a new local branch called SQL. (Will 
+3. Open Terminal. Git clone https://github.com/Barnato/SQL.git Press enter
+
+4. Git init SQL - create a new local branch called SQL. (Will 
 need to manually configure repository to use github as remote
 git remote add origin git@github.com:matttelliott/testestestes.git
 )
 
-2. Cd SQL
+5. Cd SQL
 
-3. Git pull (to avoid merge conflicts)
+6. Git pull (to avoid merge conflicts)
 
 **Create A New Branch**
 
